@@ -1,6 +1,3 @@
----
-tags: [research-methodology, final-exam, mtech]
----
 # Research Methodology — Final Exam Notes
 
 > [!info] Scope
@@ -425,13 +422,34 @@ Importance: builds trust, credibility, respect for human rights and supports val
 ## 6. Intellectual Property Rights (IPR)
 Legal rights granted to creators and inventors to protect intellectual creations and innovations.
 
-| Type | Protects | Example |
-|---|---|---|
-| Patent | Novel, eligible inventions or processes | New technical device |
-| Copyright | Original expression, literature, software, art | Research paper or source code |
-| Trademark | Distinctive names, symbols and logos | Product logo |
+| Type         | Protects                                                 | Example                            |
+| ------------ | -------------------------------------------------------- | ---------------------------------- |
+| Patent       | Novel, eligible inventions or processes                  | New technical device               |
+| Copyright    | Original expression, literature, software, art           | Research paper or source code      |
+| Trademark    | Distinctive names, symbols and logos                     | Product logo                       |
 | Trade secret | Confidential processes, formulas or business information | Confidential manufacturing process |
-| Design right | Visual or aesthetic design | Product appearance |
+| Design right | Visual or aesthetic design                               | Product appearance                 |
+Types of Intellectual Property Rights (IPR)
+
+ **1. Patent**
+A patent is a legal right granted to an inventor that allows them to prevent others from making, using or selling their invention without permission for a specified period.
+**Example:** A new encryption device or manufacturing technology.
+
+**2. Copyright**
+Copyright is a legal right that protects original creative works from unauthorized copying, reproduction and distribution.
+**Example:** Research papers, books, software and source code.
+
+**3. Trademark**
+A trademark is a legally protected name, symbol, logo or sign used to identify and distinguish the products or services of one business from another.
+**Example:** Nike's logo or Apple's logo.
+
+**4. Trade Secret**
+A trade secret is confidential business information that provides a competitive advantage and is protected against unauthorized disclosure or use.
+**Example:** Coca-Cola's secret formula.
+
+**5. Design Right**
+A design right is a legal right that protects the visual appearance, shape, pattern or aesthetic features of a product rather than its functionality.
+**Example:** The unique shape and appearance of a smartphone.
 
 ### Significance in academic research
 Protects ownership, encourages creativity and innovation, enables commercialization and economic value, recognizes researchers, supports collaboration through clear ownership and promotes global competitiveness.
